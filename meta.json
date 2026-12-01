@@ -1,0 +1,18 @@
+{
+  "description": "Claude memory patterns for AI agents: give Claude and other LLM agents long-term memory across sessions with sliding windows, summaries, SQLite/FTS5 retrieval, structured facts, episodic logs, a /memories tool handler, forgetting and privacy. Stdlib Python with tests.",
+  "topics": [
+    "claude-memory",
+    "agent-memory",
+    "ai-agents",
+    "llm-memory",
+    "long-term-memory",
+    "context-engineering",
+    "claude",
+    "rag",
+    "python",
+    "sqlite",
+    "memgpt",
+    "ai-engineering"
+  ],
+  "pages": true
+}

@@ -1,0 +1,6 @@
+title: "Claude Memory Patterns: How to Give Claude and Other AI Agents Long-Term Memory (Python Reference Code)"
+description: "Claude memory patterns for AI agents: give Claude and other LLM agents long-term memory across sessions with sliding windows, summaries, SQLite/FTS5 retrieval, structured facts, episodic logs, a /memories tool handler, forgetting and privacy. Stdlib Python with tests."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
